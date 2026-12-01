@@ -221,3 +221,27 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# AWS credentials and configuration
+.aws/
+*.pem
+*.key
+
+# Environment variables
+.env.*
+!.env.example
+
+# Raw Prowler scan reports
+output/
+scans/**/raw/
+
+# Terraform (for future infrastructure automation)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+crash.log
+
+# macOS system files
+.DS_Store
